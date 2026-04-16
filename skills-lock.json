@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "skills": {
+    "android-kotlin": {
+      "source": "smithery.ai",
+      "sourceType": "well-known",
+      "computedHash": "0bb451490ccb9e02daed97d9cd2e84071a874ba46ed5ecf5a491c2fa27f0828f"
+    },
+    "ios-dev-guidelines": {
+      "source": "smithery.ai",
+      "sourceType": "well-known",
+      "computedHash": "e6fc32d9c4e42f6cb2f9dfed2bd1486eb3d59890611b1f208cf39deeba074844"
+    },
+    "rust-errors": {
+      "source": "smithery.ai",
+      "sourceType": "well-known",
+      "computedHash": "74680aba354403b965c52050488185f047e840dcab0757cbc0bdb7a4adb19cec"
+    },
+    "tauri": {
+      "source": "smithery.ai",
+      "sourceType": "well-known",
+      "computedHash": "e9ad9f9304bdeaab54cfff99a5ab47b8215cc8043ef686ff9036e86572f36f1b"
+    },
+    "tauri-solidjs": {
+      "source": "smithery.ai",
+      "sourceType": "well-known",
+      "computedHash": "b977631715091d5c9352ef1535110949c56e663d58f1815532bd4fbef4705fbe"
+    },
+    "typescript": {
+      "source": "smithery.ai",
+      "sourceType": "well-known",
+      "computedHash": "5964c968d8c634c4dc714a78f9da3155acb55a762401e710de3148af4c94cd4d"
+    },
+    "write-rust-tests": {
+      "source": "smithery.ai",
+      "sourceType": "well-known",
+      "computedHash": "9f9411faf1cc4484c74ae8f68e274bb03fc834d5619faeb6b47c2cb1ca4336b7"
+    }
+  }
+}
